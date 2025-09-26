@@ -286,6 +286,7 @@
   \PassOptionsToClass{zihao = -4}{ctexbook}
   \PassOptionsToPackage{style = gb7714-2015ay}{biblatex}
 \fi
+% http://mirrors.ctan.org/language/chinese/ctex/ctex.pdf
 \PassOptionsToClass{
   UTF8,
   a4paper,
@@ -293,6 +294,7 @@
   openany, 
   scheme = plain,
 }{ctexbook}
+% https://mirrors.ctan.org/macros/latex/contrib/biblatex/doc/biblatex.pdf
 \PassOptionsToPackage{
   natbib = true,
   hyperref = manual,
