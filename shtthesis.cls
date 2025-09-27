@@ -35,8 +35,8 @@
 \newcommand\sht@warning[1]{\ClassWarning{shtthesis}{#1}}
 \RequirePackage{iftex}
 \ifluatex\else\ifxetex\else%
-  \sht@error{shtthesis only works with LuaLaTeX or XeLaTeX}%
-\fi\fi
+    \sht@error{shtthesis only works with LuaLaTeX or XeLaTeX}%
+  \fi\fi
 % ==============================================================================
 % Options and Declarations
 % ==============================================================================
@@ -122,114 +122,114 @@
 % ------------------------------------------------------------------------------
 \sht@define@key{
   degree-name = {
-    default = {工学博士},
-    name    = degree@name,
-  },
-  degree-name* = {
-    default = {Doctor~of~Philosophy},
-    name    = degree@name@en,
-  },
-  language = {
-    choices = {
-      chinese,
-      english,
+      default = {工学博士},
+      name    = degree@name,
     },
-  },
+  degree-name* = {
+      default = {Doctor~of~Philosophy},
+      name    = degree@name@en,
+    },
+  language = {
+      choices = {
+          chinese,
+          english,
+        },
+    },
   secret-level = {
-    name = secret@level,
-  },
+      name = secret@level,
+    },
   secret-year = {
-    name = secret@year,
-  },
+      name = secret@year,
+    },
   title = {
-    default = {标题},
-  },
+      default = {标题},
+    },
   title* = {
-    default = {Title},
-    name    = title@en,
-  },
+      default = {Title},
+      name    = title@en,
+    },
   keywords,
   keywords* = {
-    name = keywords@en,
-  },
+      name = keywords@en,
+    },
   author = {
-    default = {姓名},
-  },
+      default = {姓名},
+    },
   author* = {
-    default = {Name of author},
-    name    = author@en,
-  },
+      default = {Name of author},
+      name    = author@en,
+    },
   author-id = {
-    default = {Id of author},
-    name    = author@id,
-  },
+      default = {Id of author},
+      name    = author@id,
+    },
   entrance-year = {
-    default = {Year of entrance},
-    name    = entrance@year,
-  },
+      default = {Year of entrance},
+      name    = entrance@year,
+    },
   supervisor = {
-    default = {导师姓名},
-  },
+      default = {导师姓名},
+    },
   supervisor* = {
-    default = {Name of supervisor},
-    name    = supervisor@en,
-  },
+      default = {Name of supervisor},
+      name    = supervisor@en,
+    },
   supervisor-institution = {
-    name = supervisor@institution,
-  },
+      name = supervisor@institution,
+    },
   supervisor-institution* = {
-    name = supervisor@institution@en,
-  },
+      name = supervisor@institution@en,
+    },
   institution = {
-    % default = {上海科技大学信息科学与技术学院},
-  },
+      % default = {上海科技大学信息科学与技术学院},
+    },
   institution* = {
-    % default = {%
-    %   School~of~Information~Science~and~Technology\\%
-    %   ShanghaiTech~University%
-    % },
-    name = institution@en
-  },
+      % default = {%
+      %   School~of~Information~Science~and~Technology\\%
+      %   ShanghaiTech~University%
+      % },
+      name = institution@en
+    },
   discipline = {
-    % default = {计算机科学与技术},
-  },
+      % default = {计算机科学与技术},
+    },
   discipline* = {
-    % default = {Computer Science and Technology},
-    name = discipline@en,
-  },
+      % default = {Computer Science and Technology},
+      name = discipline@en,
+    },
   discipline-level-1 = {
-    default = {一级学科名称},
-    name    = discipline@level@i,
-  },
+      default = {一级学科名称},
+      name    = discipline@level@i,
+    },
   discipline-level-1* = {
-    default = {Name of Level-one Discipline},
-    name    = discipline@level@i@en,
-  },
+      default = {Name of Level-one Discipline},
+      name    = discipline@level@i@en,
+    },
   discipline-level-2 = {
-    default = {二级学科名称},
-    name    = discipline@level@ii,
-  },
+      default = {二级学科名称},
+      name    = discipline@level@ii,
+    },
   discipline-level-2* = {
-    default = {Name of Level-two Discipline},
-    name    = discipline@level@ii@en,
-  },
+      default = {Name of Level-two Discipline},
+      name    = discipline@level@ii@en,
+    },
   date = {
-    default = {\the\year~年~\the\month~月},
-  },
+      default = {\the\year~年~\the\month~月},
+    },
   date* = {
-    default = {\monthname,~\the\year},
-    name = date@en,
-  },
+      default = {\monthname,~\the\year},
+      name = date@en,
+    },
   clc,
   udc,
   id,
   anonymous-str = {
-    name = anonymous@str,
-    default = {***},
-  },
+      name = anonymous@str,
+      default = {***},
+    },
   bib-resource = {
-    name = bib@resource,
-  }
+      name = bib@resource,
+    }
 }
 % ------------------------------------------------------------------------------
 %   Class options
@@ -290,8 +290,8 @@
 \PassOptionsToClass{
   UTF8,
   a4paper,
-  twoside, 
-  openany, 
+  twoside,
+  openany,
   scheme = plain,
 }{ctexbook}
 % https://mirrors.ctan.org/macros/latex/contrib/biblatex/doc/biblatex.pdf
@@ -377,7 +377,7 @@
 \definecolor{ShtRed}{RGB}{146,46,23}
 \def\school@logo@missing{%
   校徽文件缺失，请至\href{https://github.com/lirundong/shtthesis/raw/v0.3/%
-  shanghaitech-emblem.pdf}{项目主页}下载！%
+    shanghaitech-emblem.pdf}{项目主页}下载！%
 }
 % ------------------------------------------------------------------------------
 %   Geometry and layouts
@@ -424,8 +424,8 @@
 % ------------------------------------------------------------------------------
 \def\sht@flat@title{\renewcommand\\{\space} \sht@title}
 \def\sht@flat@title@upper@en{%
-  \renewcommand\\{\space}%
-  \MakeUppercase{\sht@title@en}%
+\renewcommand\\{\space}%
+\MakeUppercase{\sht@title@en}%
 }
 \newcommand\sht@head@logo{%
   \IfFileExists{shanghaitech-emblem.pdf}{%
@@ -549,7 +549,7 @@
   \def\fake@bold@factor{2.5}
   \setCJKmainfont{SimSun}[
     AutoFakeBold = \fake@bold@factor,
-      ItalicFont = KaiTi,
+    ItalicFont = KaiTi,
   ]
   \setCJKsansfont{SimHei}[
     AutoFakeBold = \fake@bold@factor,
@@ -566,26 +566,26 @@
 }{
   \ifthenelse{\equal{\sht@fontset}{mac}}{
     \setCJKmainfont{Songti SC}[
-         UprightFont = * Regular,
-            BoldFont = * Bold,
-          ItalicFont = Kaiti SC Regular,
+      UprightFont = * Regular,
+      BoldFont = * Bold,
+      ItalicFont = Kaiti SC Regular,
       BoldItalicFont = Kaiti SC Bold,
     ]
     \setCJKsansfont{Heiti SC}[
       UprightFont = * Light,
-         BoldFont = * Medium,
+      BoldFont = * Medium,
     ]
     \setCJKfamilyfont{zhsong}{Songti SC}[
       UprightFont = * Regular,
-         BoldFont = * Bold,
+      BoldFont = * Bold,
     ]
     \setCJKfamilyfont{zhhei}{Heiti SC}[
       UprightFont = * Light,
-         BoldFont = * Medium,
+      BoldFont = * Medium,
     ]
     \setCJKfamilyfont{zhkai}{Kaiti SC}[
       UprightFont = * Regular,
-         BoldFont = * Bold,
+      BoldFont = * Bold,
     ]
   }{
     \IfFontExistsTF{Noto Serif CJK SC}{
@@ -777,7 +777,7 @@
 \newtheorem{remark}{注}[chapter]
 \renewcommand*{\proofname}{证明}
 \expandafter\patchcmd\csname\string\proof\endcsname{\@addpunct{.}}%
-  {\@addpunct{\emph{：}}}{}{}
+{\@addpunct{\emph{：}}}{}{}
 % ------------------------------------------------------------------------------
 %   Utility functions for ToC and bookmarks
 % ------------------------------------------------------------------------------
@@ -792,10 +792,10 @@
 \newcommand{\intotocnostar}[3]{%
   % [<\chapter|...>,<*>,<title>]
   #1#2{%
-    \phantomsection%
-    \addcontentsline{toc}{\expandafter\artxaux\string#1}{#3}%
-    #3%
-  }
+      \phantomsection%
+      \addcontentsline{toc}{\expandafter\artxaux\string#1}{#3}%
+      #3%
+    }
   \markboth{\MakeUppercase{#3}}{}%
 }
 \newcommand{\intotocstar}[3][\artxmaincnt]{%
@@ -809,15 +809,15 @@
 \newcommand{\intobmknostar}[4][0]{%
   % [<level>,<\chapter|...>,<*>,<title>]
   #2#3{%
-    \phantomsection%
-    \Hy@writebookmark%
-    {}%
-    {#4}%
-    {\@currentHref}%
-    {#1}%
-    {toc}%
-    #4%
-  }%
+      \phantomsection%
+      \Hy@writebookmark%
+      {}%
+      {#4}%
+      {\@currentHref}%
+      {#1}%
+      {toc}%
+      #4%
+    }%
   \markboth{\MakeUppercase{#4}}{}%
 }
 \newcommand{\intobmkstar}[3][0]{%
@@ -874,16 +874,16 @@
   \ifnum #1>\c@tocdepth \else
     \vskip \z@ \@plus.2\p@
     {\leftskip #2\relax \rightskip \@tocrmarg \parfillskip -\rightskip
-    \parindent #2\relax\@afterindenttrue
-    \interlinepenalty\@M
-    \leavevmode \sht@toc@section@fmt
-    \@tempdima #3\relax
-    \advance\leftskip \@tempdima \null\nobreak\hskip -\leftskip
-    {#4}\nobreak
-    \leaders\hbox{$\m@th\mkern \@dotsep \cdot\mkern \@dotsep$}\hfill
-    \nobreak
-    \hb@xt@\@pnumwidth{\hfil\normalfont \normalcolor #5}%
-    \par\penalty\@highpenalty}%
+      \parindent #2\relax\@afterindenttrue
+      \interlinepenalty\@M
+      \leavevmode \sht@toc@section@fmt
+      \@tempdima #3\relax
+      \advance\leftskip \@tempdima \null\nobreak\hskip -\leftskip
+      {#4}\nobreak
+      \leaders\hbox{$\m@th\mkern \@dotsep \cdot\mkern \@dotsep$}\hfill
+      \nobreak
+      \hb@xt@\@pnumwidth{\hfil\normalfont \normalcolor #5}%
+      \par\penalty\@highpenalty}%
   \fi
 }
 % [<title>,<page>]
@@ -893,15 +893,15 @@
     \addvspace{2.25em \@plus\p@}%
     \setlength\@tempdima{3em}%
     \begingroup
-      \parindent \z@ \rightskip \@pnumwidth
-      \parfillskip -\@pnumwidth
-      {\leavevmode
+    \parindent \z@ \rightskip \@pnumwidth
+    \parfillskip -\@pnumwidth
+    {\leavevmode
       \sht@toc@chapter@fmt #1
       \leaders\hbox{$\m@th\mkern \@dotsep \cdot\mkern \@dotsep$}
       \hfil \hb@xt@\@pnumwidth{\hss #2}}\par
-      \nobreak
-      \global\@nobreaktrue
-      \everypar{\global\@nobreakfalse\everypar{}}%
+    \nobreak
+    \global\@nobreaktrue
+    \everypar{\global\@nobreakfalse\everypar{}}%
     \endgroup
   \fi
 }
@@ -915,15 +915,15 @@
     \fi%
     \setlength\@tempdima{1.5em}%
     \begingroup
-      \parindent \z@ \rightskip \@pnumwidth
-      \parfillskip -\@pnumwidth
-      \leavevmode \sht@toc@chapter@fmt
-      \advance\leftskip\@tempdima
-      \hskip -\leftskip
-      #1\nobreak
-      \leaders\hbox{$\m@th\mkern \@dotsep \cdot\mkern \@dotsep$}
-      \hfil \nobreak\hb@xt@\@pnumwidth{\hss #2}\par
-      \penalty\@highpenalty
+    \parindent \z@ \rightskip \@pnumwidth
+    \parfillskip -\@pnumwidth
+    \leavevmode \sht@toc@chapter@fmt
+    \advance\leftskip\@tempdima
+    \hskip -\leftskip
+    #1\nobreak
+    \leaders\hbox{$\m@th\mkern \@dotsep \cdot\mkern \@dotsep$}
+    \hfil \nobreak\hb@xt@\@pnumwidth{\hss #2}\par
+    \penalty\@highpenalty
     \endgroup
   \fi
 }
@@ -965,7 +965,7 @@
     beforeskip = {7pt},
     afterskip = {18pt},
     pagestyle = Plain,
-  },
+   },
   section = {
     format = \heiti\normalsize\linespread{1.0}\raggedright,
     nameformat = {},
@@ -974,30 +974,30 @@
     aftername = \hspace{0.75\ccwd},
     beforeskip = {24pt},
     afterskip = {6pt},
-  },
+   },
   subsection = {
-    format = \heiti\normalsize\linespread{1.0}\raggedright,
-    nameformat = {},
-    numberformat = \rmfamily,
-    titleformat = {},
-    aftername = \hspace{0.75\ccwd},
-    beforeskip = {12pt},
-    afterskip = {6pt},
-  },
+      format = \heiti\normalsize\linespread{1.0}\raggedright,
+      nameformat = {},
+      numberformat = \rmfamily,
+      titleformat = {},
+      aftername = \hspace{0.75\ccwd},
+      beforeskip = {12pt},
+      afterskip = {6pt},
+    },
   subsubsection = {
-    format = \heiti\normalsize\linespread{1.0}\raggedright,
-    nameformat = {},
-    numberformat = \rmfamily,
-    titleformat = {},
-    aftername = \hspace{0.75\ccwd},
-    beforeskip = {12pt},
-    afterskip = {6pt},
-  },
+      format = \heiti\normalsize\linespread{1.0}\raggedright,
+      nameformat = {},
+      numberformat = \rmfamily,
+      titleformat = {},
+      aftername = \hspace{0.75\ccwd},
+      beforeskip = {12pt},
+      afterskip = {6pt},
+    },
   paragraph = {
-    indent = 2\ccwd,
-    beforeskip = {0pt},
-    afterskip = {0.75\ccwd},
-  },
+      indent = 2\ccwd,
+      beforeskip = {0pt},
+      afterskip = {0.75\ccwd},
+    },
   punct = quanjiao,
   space = auto,
   autoindent = true,
@@ -1020,23 +1020,23 @@
       format = \sht@chapter@fmt,
       number = \chinese{chapter},
       numberformat = {},
-    },
+     },
     section = {
       format = \sht@section@fmt,
       numberformat = {},
       indent = \sht@section@indent,
       beforeskip = {18pt},
-    },
+     },
     subsection = {
-      format = \sht@subsection@fmt,
-      numberformat = {},
-      indent = \sht@section@indent,
-    },
+        format = \sht@subsection@fmt,
+        numberformat = {},
+        indent = \sht@section@indent,
+      },
     subsubsection = {
-      format = \sht@subsection@fmt,
-      numberformat = {},
-      indent = \sht@section@indent,
-    }
+        format = \sht@subsection@fmt,
+        numberformat = {},
+        indent = \sht@section@indent,
+      }
   }
 \fi
 % ------------------------------------------------------------------------------
@@ -1082,34 +1082,34 @@
 \def\cover@tab@uline@thick{1.2pt}
 \ExplSyntaxOn
 \ProvideDocumentCommand{\shifted@uline}{%
-    O{\cover@tab@uline@thick} %
-    O{\ubox@right@shift} %
-    m}{%
+  O{\cover@tab@uline@thick} %
+  O{\ubox@right@shift} %
+  m}{%
   \def\ULthickness{#1}%
   \setlength{\ULdepth}{0.3em}%
   \hspace*{#2}%
   \uline{#3}%
 }
 \ProvideDocumentCommand{\shifted@box}{%
-    O{\cover@tab@entry@width} %
-    O{\content@left@shift} %
-    m}{%
+  O{\cover@tab@entry@width} %
+  O{\content@left@shift} %
+  m}{%
   \makebox[#1][c]{\hspace*{-#2} #3 }%
 }
 \ProvideDocumentCommand{\sht@lines@to@tab}{%
-    O{\cover@tab@uline@thick} %
-    O{\cover@tab@entry@width} %
-    O{\content@left@shift} %
-    m}{%
+  O{\cover@tab@uline@thick} %
+  O{\cover@tab@entry@width} %
+  O{\content@left@shift} %
+  m}{%
   % convert lines into table lines, adapted from `ucasthesis'
   \seq_set_split:NnV \l_tmpa_seq {\\} {#4}
   \clist_set_from_seq:NN \l_tmpa_clist \l_tmpa_seq
   \clist_clear:N \l_tmpb_clist
   \clist_map_inline:Nn \l_tmpa_clist
-    {%
-      \clist_put_right:Nn \l_tmpb_clist 
-        { \shifted@uline[#1]{\shifted@box[#2][#3]{##1}} }
-    }
+  {%
+    \clist_put_right:Nn \l_tmpb_clist
+    { \shifted@uline[#1]{\shifted@box[#2][#3]{##1}} }
+  }
   \clist_use:Nn \l_tmpb_clist { \\ & }
 }
 \ExplSyntaxOff
@@ -1200,34 +1200,34 @@
       \def\tabcolsep{1pt}
       \def\arraystretch{1.3}
       \begin{tabular}{llc}
-        作者姓名：&
-          \multicolumn{2}{c}{\shifted@uline{\shifted@box{%
-            \ifsht@anonymous%
-              \sht@anonymous@str%
-            \else%
-              \sht@author%
-            \fi%
-          }}} \\
-        指导教师：&
-          \multicolumn{2}{c}{\shifted@uline{\shifted@box{%
-            \ifsht@anonymous%
-              \sht@anonymous@str%
-            \else%
-              \sht@supervisor%
-            \fi%
-          }}} \\
+        作者姓名：                                       &
+        \multicolumn{2}{c}{\shifted@uline{\shifted@box{%
+              \ifsht@anonymous%
+                \sht@anonymous@str%
+              \else%
+                \sht@author%
+              \fi%
+        }}}                                                                \\
+        指导教师：                                       &
+        \multicolumn{2}{c}{\shifted@uline{\shifted@box{%
+              \ifsht@anonymous%
+                \sht@anonymous@str%
+              \else%
+                \sht@supervisor%
+              \fi%
+        }}}                                                                \\
         \ifdefempty{\sht@supervisor@institution}{}{ &
           \multicolumn{2}{c}{\shifted@uline{%
-            \shifted@box{\sht@supervisor@institution}}} \\
+        \shifted@box{\sht@supervisor@institution}}}                        \\
         }
-        学位类别：&
-          \multicolumn{2}{c}{\shifted@uline{\shifted@box{\sht@degree@name}}} \\
-        一级学科：&
-          \multicolumn{2}{c}{\shifted@uline{%
-            \shifted@box{\sht@discipline@level@i}}} \\
-        \multicolumn{2}{l}{学校/学院名称：} &
-          \shifted@uline{\shifted@box[\cover@tab@last@entry@width]{%
-            \sht@institution}} \\
+        学位类别：                                       &
+        \multicolumn{2}{c}{\shifted@uline{\shifted@box{\sht@degree@name}}} \\
+        一级学科：                                       &
+        \multicolumn{2}{c}{\shifted@uline{%
+        \shifted@box{\sht@discipline@level@i}}}                            \\
+        \multicolumn{2}{l}{学校/学院名称：}                &
+        \shifted@uline{\shifted@box[\cover@tab@last@entry@width]{%
+        \sht@institution}}                                                 \\
       \end{tabular}
     }
 
@@ -1320,33 +1320,33 @@
       \def\tabcolsep{1pt}
       \def\arraystretch{1.3}
       \begin{tabular}{cc}
-        题\hspace{2\ccwd}目：&
-          \sht@lines@to@tab[\cover@tab@uline@thick@undergraduate]%
-            [\cover@tab@entry@width@undergraduate]{\sht@title} \\
-        学生姓名：&
-          \shifted@uline[\cover@tab@uline@thick@undergraduate]%
-            {\shifted@box[\cover@tab@entry@width@undergraduate]{%
-              \sht@author}} \\
-        学\hspace{2\ccwd}号：&
-          \shifted@uline[\cover@tab@uline@thick@undergraduate]%
-            {\shifted@box[\cover@tab@entry@width@undergraduate]{%
-              \sht@author@id}} \\
-        入学年份：&
-          \shifted@uline[\cover@tab@uline@thick@undergraduate]%
-            {\shifted@box[\cover@tab@entry@width@undergraduate]{%
-              \sht@entrance@year}} \\
-        所在学院：&
-          \shifted@uline[\cover@tab@uline@thick@undergraduate]%
-            {\shifted@box[\cover@tab@entry@width@undergraduate]{%
-              \sht@institution}} \\
-        攻读专业：&
-          \shifted@uline[\cover@tab@uline@thick@undergraduate]%
-            {\shifted@box[\cover@tab@entry@width@undergraduate]{%
-              \sht@discipline}} \\
-        指导教师：&
-          \shifted@uline[\cover@tab@uline@thick@undergraduate]%
-            {\shifted@box[\cover@tab@entry@width@undergraduate]{%
-              \sht@supervisor}} \\
+        题\hspace{2\ccwd}目： &
+        \sht@lines@to@tab[\cover@tab@uline@thick@undergraduate]%
+        [\cover@tab@entry@width@undergraduate]{\sht@title} \\
+        学生姓名：              &
+        \shifted@uline[\cover@tab@uline@thick@undergraduate]%
+        {\shifted@box[\cover@tab@entry@width@undergraduate]{%
+        \sht@author}}                                      \\
+        学\hspace{2\ccwd}号： &
+        \shifted@uline[\cover@tab@uline@thick@undergraduate]%
+        {\shifted@box[\cover@tab@entry@width@undergraduate]{%
+        \sht@author@id}}                                   \\
+        入学年份：              &
+        \shifted@uline[\cover@tab@uline@thick@undergraduate]%
+        {\shifted@box[\cover@tab@entry@width@undergraduate]{%
+        \sht@entrance@year}}                               \\
+        所在学院：              &
+        \shifted@uline[\cover@tab@uline@thick@undergraduate]%
+        {\shifted@box[\cover@tab@entry@width@undergraduate]{%
+        \sht@institution}}                                 \\
+        攻读专业：              &
+        \shifted@uline[\cover@tab@uline@thick@undergraduate]%
+        {\shifted@box[\cover@tab@entry@width@undergraduate]{%
+        \sht@discipline}}                                  \\
+        指导教师：              &
+        \shifted@uline[\cover@tab@uline@thick@undergraduate]%
+        {\shifted@box[\cover@tab@entry@width@undergraduate]{%
+        \sht@supervisor}}                                  \\
       \end{tabular}
     }
 
@@ -1382,34 +1382,34 @@
       \def\tabcolsep{1pt}
       \def\arraystretch{1.3}
       \begin{tabular}{lc}
-        Subject: &
-          \sht@lines@to@tab[\cover@tab@uline@thick@undergraduate]%
-            [\cover@tab@entry@width@undergraduate][\content@left@shift@en]{%
-              \sht@title@en} \\
-        Student Name: &
-          \shifted@uline[\cover@tab@uline@thick@undergraduate]%
-            {\shifted@box[\cover@tab@entry@width@undergraduate]%
-              [\content@left@shift@en]{\sht@author@en}} \\
-        Student ID: &
-          \shifted@uline[\cover@tab@uline@thick@undergraduate]%
-            {\shifted@box[\cover@tab@entry@width@undergraduate]%
-              [\content@left@shift@en]{\sht@author@id}} \\
+        Subject:          &
+        \sht@lines@to@tab[\cover@tab@uline@thick@undergraduate]%
+        [\cover@tab@entry@width@undergraduate][\content@left@shift@en]{%
+        \sht@title@en}                                 \\
+        Student Name:     &
+        \shifted@uline[\cover@tab@uline@thick@undergraduate]%
+        {\shifted@box[\cover@tab@entry@width@undergraduate]%
+        [\content@left@shift@en]{\sht@author@en}}      \\
+        Student ID:       &
+        \shifted@uline[\cover@tab@uline@thick@undergraduate]%
+        {\shifted@box[\cover@tab@entry@width@undergraduate]%
+        [\content@left@shift@en]{\sht@author@id}}      \\
         Year of Entrance: &
-          \shifted@uline[\cover@tab@uline@thick@undergraduate]%
-            {\shifted@box[\cover@tab@entry@width@undergraduate]%
-              [\content@left@shift@en]{\sht@entrance@year}} \\
-        School: &
-          \shifted@uline[\cover@tab@uline@thick@undergraduate]%
-            {\shifted@box[\cover@tab@entry@width@undergraduate]%
-              [\content@left@shift@en]{\sht@institution@en}} \\
-        Major: &
-          \shifted@uline[\cover@tab@uline@thick@undergraduate]%
-            {\shifted@box[\cover@tab@entry@width@undergraduate]%
-              [\content@left@shift@en]{\sht@discipline@en}} \\
-        Advisor: &
-          \shifted@uline[\cover@tab@uline@thick@undergraduate]%
-            {\shifted@box[\cover@tab@entry@width@undergraduate]%
-              [\content@left@shift@en]{\sht@supervisor@en}} \\
+        \shifted@uline[\cover@tab@uline@thick@undergraduate]%
+        {\shifted@box[\cover@tab@entry@width@undergraduate]%
+        [\content@left@shift@en]{\sht@entrance@year}}  \\
+        School:           &
+        \shifted@uline[\cover@tab@uline@thick@undergraduate]%
+        {\shifted@box[\cover@tab@entry@width@undergraduate]%
+        [\content@left@shift@en]{\sht@institution@en}} \\
+        Major:            &
+        \shifted@uline[\cover@tab@uline@thick@undergraduate]%
+        {\shifted@box[\cover@tab@entry@width@undergraduate]%
+        [\content@left@shift@en]{\sht@discipline@en}}  \\
+        Advisor:          &
+        \shifted@uline[\cover@tab@uline@thick@undergraduate]%
+        {\shifted@box[\cover@tab@entry@width@undergraduate]%
+        [\content@left@shift@en]{\sht@supervisor@en}}  \\
       \end{tabular}
     }
 
@@ -1463,7 +1463,7 @@
     保留送交学位论文的副本，允许该论文被查阅，可以按照学术研究公开原则和保护知识产权%
     的原则公布该论文的全部或部分内容，可以采用影印、缩印或其他复制手段保存、汇编本%
     学位论文。
-    
+
     涉密及延迟公开的学位论文在解密或延迟期后适用本声明。
 
     \vspace*{3ex}

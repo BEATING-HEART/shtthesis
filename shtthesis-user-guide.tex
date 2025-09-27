@@ -227,39 +227,39 @@
 \end{abstract}
 
 \begin{abstract*}[flattitle]
-  We elaborate on the usage of document class \shtthesis{} v\version{}, including its compiling process, class options and provided functionalities. We hope this document can help the reader to quickly typeset his or her thesis. 
+  We elaborate on the usage of document class \shtthesis{} v\version{}, including its compiling process, class options and provided functionalities. We hope this document can help the reader to quickly typeset his or her thesis.
 
-  \shtthesis{} is intended to cover all format requirements of ShanghaiTech graduate/undergraduate thesis with minimal function set and introduce no restriction to the user. Specifying documentclass to \shtthesis{} is suﬀicient for the basic typesetting requirements. This document class uses \verb|\shtsetup| to uniformly set up mandatory information and only provides minimum auxiliary commands to meet all format requirements. Users can import other packages and functionalities according to their writing habits. 
+  \shtthesis{} is intended to cover all format requirements of ShanghaiTech graduate/undergraduate thesis with minimal function set and introduce no restriction to the user. Specifying documentclass to \shtthesis{} is suﬀicient for the basic typesetting requirements. This document class uses \verb|\shtsetup| to uniformly set up mandatory information and only provides minimum auxiliary commands to meet all format requirements. Users can import other packages and functionalities according to their writing habits.
 \end{abstract*}
 
 \makeindices
 
 \ifgraduate
-\begin{nomenclatures}
-  \header[单位]{符号}{说明}
-  \item[$\symup{{m^{2} \cdot s^{-2} \cdot K^{-1}}}$]{$R$}{the gas constant}
-  \item[$\symup{{m^{2} \cdot s^{-2} \cdot K^{-1}}}$]{$C_v$}{specific heat capacity at constant volume}
-  \item[$\symup{{m^{2} \cdot s^{-2} \cdot K^{-1}}}$]{$C_p$}{specific heat capacity at constant pressure}
-  \item[$\symup{{m^{2} \cdot s^{-2}}}$]{$E$}{specific total energy}
-  \item[$\symup{{kg \cdot m \cdot s^{-3} \cdot K^{-1}}}$]{$k$}{thermal conductivity}
-  \item[$\symup{{kg \cdot m^{-1} \cdot s^{-2}}}$]{$S_{ij}$}{deviatoric stress tensor}
-  \item[$\symup{{kg \cdot m^{-1} \cdot s^{-2}}}$]{$\tau_{ij}$}{viscous stress tensor}
-  \item[$\symup{{1}}$]{$\delta_{ij}$}{Kronecker tensor}
-\end{nomenclatures}
+  \begin{nomenclatures}
+    \header[单位]{符号}{说明}
+    \item[$\symup{{m^{2} \cdot s^{-2} \cdot K^{-1}}}$]{$R$}{the gas constant}
+    \item[$\symup{{m^{2} \cdot s^{-2} \cdot K^{-1}}}$]{$C_v$}{specific heat capacity at constant volume}
+    \item[$\symup{{m^{2} \cdot s^{-2} \cdot K^{-1}}}$]{$C_p$}{specific heat capacity at constant pressure}
+    \item[$\symup{{m^{2} \cdot s^{-2}}}$]{$E$}{specific total energy}
+    \item[$\symup{{kg \cdot m \cdot s^{-3} \cdot K^{-1}}}$]{$k$}{thermal conductivity}
+    \item[$\symup{{kg \cdot m^{-1} \cdot s^{-2}}}$]{$S_{ij}$}{deviatoric stress tensor}
+    \item[$\symup{{kg \cdot m^{-1} \cdot s^{-2}}}$]{$\tau_{ij}$}{viscous stress tensor}
+    \item[$\symup{{1}}$]{$\delta_{ij}$}{Kronecker tensor}
+  \end{nomenclatures}
 
-\begin{nomenclatures}[缩写]
-  \header{缩写}{全称}
-  \item{CFD}{Computational Fluid Dynamics}
-  \item{CFL}{Courant-Friedrichs-Lewy}
-  \item{WENO}{Weighted Essentially Non-oscillatory}
-  \item{ZND}{Zel'dovich-von Neumann-Doering}
-\end{nomenclatures}
+  \begin{nomenclatures}[缩写]
+    \header{缩写}{全称}
+    \item{CFD}{Computational Fluid Dynamics}
+    \item{CFL}{Courant-Friedrichs-Lewy}
+    \item{WENO}{Weighted Essentially Non-oscillatory}
+    \item{ZND}{Zel'dovich-von Neumann-Doering}
+  \end{nomenclatures}
 
-\begin{nomenclatures}[算子 \& 说明]
-  \item{$\Delta$}{difference}
-  \item{$\nabla$}{gradient operator}
-  \item{$\delta^{\pm}$}{upwind-biased interpolation scheme}
-\end{nomenclatures}
+  \begin{nomenclatures}[算子 \& 说明]
+    \item{$\Delta$}{difference}
+    \item{$\nabla$}{gradient operator}
+    \item{$\delta^{\pm}$}{upwind-biased interpolation scheme}
+  \end{nomenclatures}
 \fi
 
 \mainmatter
@@ -275,32 +275,32 @@
 
 对于文中出现的命令说明，例如：
 \begin{latex}
-\foo[<bar>]{<baz>}
+  \foo[<bar>]{<baz>}
 \end{latex}
 其中，由 \verb|[]| 包裹的为命令的\emph{可选参数}，由 \verb|{}| 包裹的为命令的\emph{必选参数}，由 \verb|<>| 包裹的为\emph{参数名称}。在为某一参数赋值时，不必输入前后的尖括号\verb|<>|。例如，欲对 \verb|\foo| 命令设定参数 \verb|bar=this-arg|、\verb|baz=另一参数|：
 \begin{latex}
-\foo[this-arg]{另一参数}
+  \foo[this-arg]{另一参数}
 \end{latex}
 
 \chapter{模板使用}
 \section{模板安装}
 \shtthesis{} 已经发布至 CTAN\footnote{\url{https://www.ctan.org/pkg/shtthesis}} 并已收录至 \TeX{} Live 中，推荐使用 \TeX{} Live 的包管理器 \verb|tlmgr| 直接安装：
 \begin{shell}
-`\prompt' tlmgr install shtthesis
+  `\prompt' tlmgr install shtthesis
 \end{shell}
 若当前发行版已包含 \shtthesis{}，建议在使用前更新至 CTAN 上的最新版：
 \begin{shell}
-`\prompt' tlmgr update shtthesis
+  `\prompt' tlmgr update shtthesis
 \end{shell}
 
 为避免版权问题，上传至 CTAN 的 \shtthesis{} 并不包含校徽文件，需要至项目主页下载 shanghaitech-emblem.pdf\footnote{\url{https://github.com/lirundong/shtthesis/raw/v0.3/shanghaitech-emblem.pdf}}。假设用户的论文文档为 thesis.tex，参考文献数据库为 reference.bib （本文档的 bib 数据库由 \jobname.tex 自动生成），则需要将下载的校徽文件与它们放在同一目录下，下文称为\emph{工作目录}。工作目录中必要的文件包括：
 \begin{center}
   \begin{tabular}{ll}
     \toprule
-    文件名称 & 说明 \\
-    \midrule 
-    thesis.tex & 论文文档 \\
-    reference.bib & 参考文献数据库 \\
+    文件名称                    & 说明       \\
+    \midrule
+    thesis.tex              & 论文文档     \\
+    reference.bib           & 参考文献数据库  \\
     shanghaitech-emblem.pdf & 上海科技大学校徽 \\
     \bottomrule
   \end{tabular}
@@ -311,22 +311,22 @@
 
 在完成环境配置后，即可使用 \verb|latexmk| 工具完成编译。打开终端（Windows 用户打开 CMD）切换至工作目录，使用 \hologo{XeLaTeX} 引擎进行编译：
 \begin{shell}
-`\prompt' latexmk -pdfxe
+  `\prompt' latexmk -pdfxe
 \end{shell}
 若偏好使用 \hologo{LuaLaTeX} 引擎，则编译命令为：
 \begin{shell}
-`\prompt' latexmk -pdflua
+  `\prompt' latexmk -pdflua
 \end{shell}
 
 一般来说，\hologo{XeLaTeX} 引擎的编译速度较快且占用资源较少，而 \hologo{LuaLaTeX} 引擎的编译结果似乎有更好的跨平台规范性。在 \shtthesis{} 开发过程中，曾出现过在 macOS 下 \hologo{XeLaTeX} 编译的 PDF 在 Windows 下无法打开，而 \hologo{LuaLaTeX} 编译结果正常的情况。若使用 LuaHB\hologo{TeX} 引擎编译，还可进一步使用 Emoji 等功能。例如：\emoji{hot-pepper}\emoji{pear}\emoji{keycap-ten}\emoji{syringe}\emoji{sweat-drops}\emoji{cow-face}\emoji{beer-mug}\footnote{如果使用非 LuaHB\hologo{TeX} 引擎编译，您只能看到一堆方框……}。LuaHB\hologo{TeX} 引擎是 \hologo{TeX} Live 2020 中 \hologo{LuaLaTeX} 的默认实现，在 \hologo{TeX} Live 2019 下使用 LuaHB\hologo{TeX} 的方法为：
 \begin{shell}
-`\prompt' latexmk -pdflua -pdflualatex=lualatex-dev
+  `\prompt' latexmk -pdflua -pdflualatex=lualatex-dev
 \end{shell}
 
 \section{载入模板类}
 模板安装完成后，在论文文件 thesis.tex 开头使用
 \begin{latex}
-\documentclass[<类参数>]{shtthesis}
+  \documentclass[<类参数>]{shtthesis}
 \end{latex}
 即可载入模板。\shtthesis{} 接受的类参数包括：用于指定学位类型的 \texttt{\{bachelor | master | doctor\}} 选项、用于生成盲审论文的 \verb|anonymous| 选项，用于生成打印版论文的 \verb|print| 选项，以及传递给 \textsf{cexbook} 的其他选项。多个选项间以英文逗号“,”隔开。
 
@@ -337,36 +337,36 @@
 
 2020 年学位申请时，本科生收到过包含下述内容的通知：
 \begin{quotation}
-“如果是使用Latex版模板，保证封面与学校的word版要求完全一致，正文中的格式不要求在字号等细节方面与Word版要求严格一致，但要做到自己的论文自统一并且符合常用规范。”
+  “如果是使用Latex版模板，保证封面与学校的word版要求完全一致，正文中的格式不要求在字号等细节方面与Word版要求严格一致，但要做到自己的论文自统一并且符合常用规范。”
 \end{quotation}
 因此 \shtthesis{} 为本科生论文额外提供了 \verb|comfort| 选项，在保证封面符合规范的同时优化正文的排版细节，使最终论文视觉上更为舒适统一且正式。推荐排版本科论文时使用：
 \begin{latex}
-\documentclass[bachelor, comfort]{shtthesis}
+  \documentclass[bachelor, comfort]{shtthesis}
 \end{latex}
 
 \subsection{\texttt{anonymous} 选项} \label{sec::option_anonymous}
 为方便生成研究生论文盲审时所需的匿名版论文，传入 \verb|anonymous| 类参数即可将论文中英文封面的作者信息、导师信息，以及附录中的作者简历替换为匿名字符串，将作者论文发表、专利申请记录替换为匿名版本，并隐去文末的致谢部分：
 \begin{latex}
-\documentclass[anonymous]{shtthesis}
+  \documentclass[anonymous]{shtthesis}
 \end{latex}
 \shtthesis{} 默认的匿名字符串为连续的三个英文星号“***”，该字符串可使通过 \verb|\shtsetup| 的 \verb|anonymous-str| 选项修改：
 \begin{latex}
-\shtsetup{
-  anonymous-str = XXX, % 作者、导师姓名在匿名环境下显示为 XXX
-}
+  \shtsetup{
+    anonymous-str = XXX, % 作者、导师姓名在匿名环境下显示为 XXX
+  }
 \end{latex}
 \verb|\shtsetup| 命令的使用方法详见第~\ref{sec::setup_info} 节。
 
 \subsection{\texttt{print} 选项}
 传入 \verb|print| 选项后，论文中所有超链接变为黑色（包括文献引用、URL 等），以避免黑白打印后彩色链接内容呈浅灰色影响观感；同时将奇数页、偶数页的内侧页边距分别增加 0.63 厘米以便于装订。
 \begin{latex}
-\documentclass[print]{shtthesis}
+  \documentclass[print]{shtthesis}
 \end{latex}
 
 \subsection{传递给 \textsf{ctexbook} 的其他选项}
 \shtthesis{} 实际使用 \CTeX 宏包提供的 \textsf{ctexbook} 文档类排版，除上述选项外的类参数会传递给 \textsf{ctexbook}。其中需要注意的选项为 \verb|fontset|，即设定论文所用的字体集。\CTeX 宏包自身能够根据编译平台选择合适的字体集，也可以手动设置相应的 fontset，例如在 Windows 平台下设置 \verb|fontset=windows|，在 macOS 平台下设置 \verb|fontset=mac|：
 \begin{latex}
-\documentclass[fontset=windows]{shtthesis}
+  \documentclass[fontset=windows]{shtthesis}
 \end{latex}
 不同字体集所用字体见表~\ref{tab::fonts}。在 Linux/UNIX 环境下对于宋体和黑体，会首先检测思源宋体/黑体（Source Han 字体或 Noto CJK 字体）是否安装，若未检测到则回退至 Fandol 宋体/黑体；对于楷体和仿宋，则会依次检测方正楷体/仿宋-GBK 是否安装，若未检测到则退回至 Fandol 楷体/仿宋。
 
@@ -380,10 +380,10 @@
     \label{tab::chs_fonts}
     \begin{tabular}{*{3}{c}}
       \toprule
-      Windows & macOS & Linux/UNIX \\
+      Windows        & macOS            & Linux/UNIX                         \\
       \midrule
-      \songti   中易宋体 & \songti   华文宋体简体 & \songti   思源宋体 $\to$ Fandol 宋体 \\
-      \heiti    中易黑体 & \heiti    华文黑体简体 & \heiti    思源黑体 $\to$ Fandol 黑体 \\
+      \songti   中易宋体 & \songti   华文宋体简体 & \songti   思源宋体 $\to$ Fandol 宋体     \\
+      \heiti    中易黑体 & \heiti    华文黑体简体 & \heiti    思源黑体 $\to$ Fandol 黑体     \\
       \kaishu   中易楷体 & \kaishu   华文楷体简体 & \kaishu   方正楷体-GBK $\to$ Fandol 楷体 \\
       \fangsong 中易仿宋 & \fangsong 华文仿宋简体 & \fangsong 方正仿宋-GBK $\to$ Fandol 仿宋 \\
       \bottomrule
@@ -398,7 +398,7 @@
     \label{tab::eng_fonts}
     \begin{tabular}{*{3}{c}}
       \toprule
-      \textrm{Serif} & \textsf{Sans Serif} & \texttt{Typewriter} \\
+      \textrm{Serif}              & \textsf{Sans Serif}        & \texttt{Typewriter}         \\
       \midrule
       \textrm{\TeX{} Gyre Termes} & \textsf{\TeX{} Gyre Heros} & \texttt{\TeX{} Gyre Cursor} \\
       \bottomrule
@@ -413,51 +413,51 @@
 
 研究生论文信息设定样例为：
 \begin{latex}
-\shtsetup{
-  degree-name = {工学硕士},
-  degree-name* = {Master~of~Science~in~Engineering},
-  secret-level = {白给},
-  title = {\ShtThesis{}~v\version{}~使用说明},
-  title* = {A~User's~Guide\\to\\\ShtThesis{}~v\version{}},
-  keywords = {上海科技大学，学位论文，\LaTeX{}},
-  keywords* = {ShanghaiTech~University, Thesis, \LaTeX{}},
-  author = {李润东},
-  author* = {Li~Rundong},
-  institution = {上海科技大学信息科学与技术学院},
-  institution* = {School~of~Information~Science~and~Technology\\%
-                  ShanghaiTech~University},
-  supervisor = {范睿~副教授},
-  supervisor* = {Professor~Fan~Rui},
-  supervisor-institution = {上海科技大学信息科学与技术学院},
-  discipline-level-1 = {计算机科学与技术},
-  discipline-level-1* = {Computer~Science~and~Technology},
-  date = {2020~年~6~月},
-  date* = {June,~2020},
-  bib-resource = {reference.bib},
-}
+  \shtsetup{
+    degree-name = {工学硕士},
+    degree-name* = {Master~of~Science~in~Engineering},
+    secret-level = {白给},
+    title = {\ShtThesis{}~v\version{}~使用说明},
+    title* = {A~User's~Guide\\to\\\ShtThesis{}~v\version{}},
+    keywords = {上海科技大学，学位论文，\LaTeX{}},
+    keywords* = {ShanghaiTech~University, Thesis, \LaTeX{}},
+    author = {李润东},
+    author* = {Li~Rundong},
+    institution = {上海科技大学信息科学与技术学院},
+    institution* = {School~of~Information~Science~and~Technology\\%
+        ShanghaiTech~University},
+    supervisor = {范睿~副教授},
+    supervisor* = {Professor~Fan~Rui},
+    supervisor-institution = {上海科技大学信息科学与技术学院},
+    discipline-level-1 = {计算机科学与技术},
+    discipline-level-1* = {Computer~Science~and~Technology},
+    date = {2020~年~6~月},
+    date* = {June,~2020},
+    bib-resource = {reference.bib},
+  }
 \end{latex}
 
 本科生论文信息设定样例为：
 \begin{latex}
-\shtsetup{
-  title = {\ShtThesis{}~v\version{}\\使用说明},
-  title* = {A~User's~Guide~to\\\ShtThesis{}~v\version{}},
-  keywords = {上海科技大学，学位论文，\LaTeX{}},
-  keywords* = {ShanghaiTech~University, Thesis, \LaTeX{}},
-  date = {2020~年~06~月},
-  date* = {06~/~2020},
-  author = {李润东},
-  author* = {Rundong~Li},
-  author-id = {36273800},
-  entrance-year = {2017},
-  institution = {信息科学与技术学院},
-  institution* = {School~of~Information~Science~and~Technology},
-  supervisor = {范睿},
-  supervisor* = {Rui~Fan},
-  discipline = {计算机科学与技术},
-  discipline* = {Computer~Science~and~Technology},
-  bib-resource = {reference.bib},
-}
+  \shtsetup{
+    title = {\ShtThesis{}~v\version{}\\使用说明},
+    title* = {A~User's~Guide~to\\\ShtThesis{}~v\version{}},
+    keywords = {上海科技大学，学位论文，\LaTeX{}},
+    keywords* = {ShanghaiTech~University, Thesis, \LaTeX{}},
+    date = {2020~年~06~月},
+    date* = {06~/~2020},
+    author = {李润东},
+    author* = {Rundong~Li},
+    author-id = {36273800},
+    entrance-year = {2017},
+    institution = {信息科学与技术学院},
+    institution* = {School~of~Information~Science~and~Technology},
+    supervisor = {范睿},
+    supervisor* = {Rui~Fan},
+    discipline = {计算机科学与技术},
+    discipline* = {Computer~Science~and~Technology},
+    bib-resource = {reference.bib},
+  }
 \end{latex}
 
 在 \verb|\shtsetup| 的 key=value 设定机制中，表示中文信息条目的 key 为 \verb|-| 连接的小写单词（例如研究生学位中文名称 \verb|degree-name|），由 \verb|*| 结尾的 key 一般表示对应的英文条目（例如研究生学位英文名称 \verb|degree-name*|）；value 可以在前后添加大括号，也可以不添加。特别需要注意 \verb|\shtsetup| 命令内\emph{不能有空行}。
@@ -465,16 +465,16 @@
 \subsection{学位信息}
 研究生学位论文需要额外设定的学位信息包括：学位名称（degree-name）和英文学位名称（degree-name*），具体见表~\ref{tab::degree_info}。学位类型会影响 \shtthesis{} 的中英文封面内容。
 \begin{table}[htb]
-\centering
-\caption{通过\texttt{shtsetup}设定的学位信息} \label{tab::degree_info}
-\begin{tabular}{llp{0.5\columnwidth}}
-  \toprule
-  key & value 样例 & 说明 \\
-  \midrule
-  degree-name & 学术型博士 & 中文学位名称，《规范》中学术型学位中文名称包括：\emph{学术型博士}、\emph{理学硕士}、\emph{工学硕士} \\
-  degree-name* & Doctor~of~Philosophy & 英文学位名称，《规范》中上述学位对应的英文名称为：\emph{Doctor~of~Philosophy}、\emph{Master~of~Natural~Science}、\emph{Master~of~Science~in~Engineering} \\
-  \bottomrule
-\end{tabular}
+  \centering
+  \caption{通过\texttt{shtsetup}设定的学位信息} \label{tab::degree_info}
+  \begin{tabular}{llp{0.5\columnwidth}}
+    \toprule
+    key          & value 样例             & 说明                                                                                                                            \\
+    \midrule
+    degree-name  & 学术型博士                & 中文学位名称，《规范》中学术型学位中文名称包括：\emph{学术型博士}、\emph{理学硕士}、\emph{工学硕士}                                                                  \\
+    degree-name* & Doctor~of~Philosophy & 英文学位名称，《规范》中上述学位对应的英文名称为：\emph{Doctor~of~Philosophy}、\emph{Master~of~Natural~Science}、\emph{Master~of~Science~in~Engineering} \\
+    \bottomrule
+  \end{tabular}
 \end{table}
 
 \subsection{论文标题信息}
@@ -485,63 +485,63 @@
 
 特别注意研究生和本科生的英文名格式要求不一致：研究生要求以姓氏拼音在前、名字拼音在后、中间以半角空格分隔的格式书写英文姓名：
 \begin{latex}
-\shtsetup{
-  % 研究生中英文姓名格式要求
-  author = 李润东,
-  author* = {Li~Rundong}, % 正确写法
-  % author* = {Rundong~Li}, % 错误写法
-}
+  \shtsetup{
+    % 研究生中英文姓名格式要求
+    author = 李润东,
+    author* = {Li~Rundong}, % 正确写法
+    % author* = {Rundong~Li}, % 错误写法
+  }
 \end{latex}
 而本科生要求以名字拼音在前、姓氏拼音在后、中间以半角空格分隔的格式书写英文姓名：
 \begin{latex}
-\shtsetup{
-  % 本科生中英文姓名格式要求
-  author = 李润东,
-  author* = {Rundong~Li}, % 正确写法
-  % author* = {Li~Rundong}, % 错误写法
-}
+  \shtsetup{
+    % 本科生中英文姓名格式要求
+    author = 李润东,
+    author* = {Rundong~Li}, % 正确写法
+    % author* = {Li~Rundong}, % 错误写法
+  }
 \end{latex}
 
 研究生需要设定完整的学校、学院名称，中文名称（institution）不可带换行符，英文名称（institution*）应在学院、学校名称间加入换行符，否则封面排版会出现错误：
 \begin{latex}
-\shtsetup{
-  institution = 上海科技大学信息科学与技术学院,
-  institution* = {School~of~Information~Science~and~Technology\\%
-                  ShanghaiTech~University},
-}
+  \shtsetup{
+    institution = 上海科技大学信息科学与技术学院,
+    institution* = {School~of~Information~Science~and~Technology\\%
+        ShanghaiTech~University},
+  }
 \end{latex}
 本科生则不必包含学校名称，直接设定学院名称即可，注意中英文名称中均不能包含换行符：
 \begin{latex}
-\shtsetup{
-  institution = 信息科学与技术学院,
-  institution* = {School~of~Information~Science~and~Technology},
-}
+  \shtsetup{
+    institution = 信息科学与技术学院,
+    institution* = {School~of~Information~Science~and~Technology},
+  }
 \end{latex}
 
 \subsection{导师信息}
 需要设定的导师信息包括：导师中英文姓名（supervisor 和 supervisor*）和导师单位中文名称（supervisor-institution）。注意在中文封面中，导师姓名和单位分两行显示在“指导教师”条目下。根据《规范》，导师中文姓名（supervisor）应包含导师职称，如教授、副教授、助理教授、研究员、副研究员，以一个半角空格跟随在姓名之后；导师英文姓名（supervisor*）则统一以“Professor”开头，与英文姓名以一个半角空格隔开。导师单位中文名称（supervisor-institution）不可包含换行符。
 \begin{latex}
-\shtsetup{
-  supervisor = {范睿~副教授},
-  supervisor* = {Professor~Fan~Rui},
-  supervisor-institution = {上海科技大学信息科学与技术学院},
-}
+  \shtsetup{
+    supervisor = {范睿~副教授},
+    supervisor* = {Professor~Fan~Rui},
+    supervisor-institution = {上海科技大学信息科学与技术学院},
+  }
 \end{latex}
 
 \subsection{成文日期}
 通过 date 和 date* 分别设置中英文成文日期，日期内容应按照申请学位的时间节点填写，具体请参考当年《规范》。研究生成文日期格式为：
 \begin{latex}
-\shtsetup{
-  date = {2020~年~6~月},
-  date* = {June,~2020},
-}
+  \shtsetup{
+    date = {2020~年~6~月},
+    date* = {June,~2020},
+  }
 \end{latex}
 本科生成文日期格式为：
 \begin{latex}
-\shtsetup{
-  date = {2020~年~06~月},
-  date* = {06~/~2020},
-}
+  \shtsetup{
+    date = {2020~年~06~月},
+    date* = {06~/~2020},
+  }
 \end{latex}
 
 \section{前言部分}
@@ -550,47 +550,47 @@
 \subsection{论文摘要及关键词}
 论文中英文摘要在正文部分 \verb|\frontmatter| 之后、\verb|\makeindices| 之前，分别在 abstract 和 abstract* 环境中输入。摘要环境对内容没有限制：
 \begin{latex}
-\begin{abstract}
-  中文摘要内容...
-\end{abstract}
+  \begin{abstract}
+    中文摘要内容...
+  \end{abstract}
 
-\begin{abstract*}
-  English abstract content...
-\end{abstract*}
+  \begin{abstract*}
+    English abstract content...
+  \end{abstract*}
 \end{latex}
 
 需要注意，本科生论文要求在中英文摘要中包含论文标题。默认情况下，\shtthesis 的 abstract 和 abstract* 环境会按照 \verb|\shtsetup| 中指定的标题及其中的换行符进行排版。如果希望在摘要中显示的标题不换行，则可以向摘要环境传入 \verb|flattitle| 选项，排版时会将 title 和 title* 中的换行符替换为空格：
 \begin{latex}
-\begin{abstract}[flattitle]
-  % 摘要标题排版时不换行
-  中文摘要内容...
-\end{abstract}
+  \begin{abstract}[flattitle]
+    % 摘要标题排版时不换行
+    中文摘要内容...
+  \end{abstract}
 \end{latex}
 
 论文中英文关键词在 \verb|\shtsetup| 命令中分别以 keywords 和 keywords* 设定。注意 \shtthesis{} v\version{} 中尚未实现分词处理，此处输入的 value 将不经任何预处理，直接插入至正文中排版。因此，中文关键词（keywords）之间应该以中文逗号“，”隔开且不包含空格；英文关键词（keywords*）之间应该以半角逗号“,”隔开，并在每一半角逗号后跟随一个半角空格。
 \begin{latex}
-\shtsetup{
-  keywords = {上海科技大学，学位论文，\LaTeX{}},
-  keywords* = {ShanghaiTech~University, Thesis, \LaTeX{}},
-}
+  \shtsetup{
+    keywords = {上海科技大学，学位论文，\LaTeX{}},
+    keywords* = {ShanghaiTech~University, Thesis, \LaTeX{}},
+  }
 \end{latex}
 
 \subsection{目录及图形、表格、符号列表}
 \shtthesis{} 重载了 \verb|\makeindices| 命令，可一次生成目录、图形列表和表格列表。默认目录中正文标题列出至第 3 级（即 subsection），若包含附录则目录中只列出“附录”一项（附录各级标题仍会生成 PDF 书签），图形、表格列表中列出图表标题的全部内容。对于特别长的图形、表格标题，可以在 \verb|\caption| 命令中指定短标题，从而使列表条目更为简明：
 \begin{latex}
-\begin{figure}
-  \caption[出现在图形列表内的短标题]{出现在正文中的长标题}
-  % ...
-\end{figure}
+  \begin{figure}
+    \caption[出现在图形列表内的短标题]{出现在正文中的长标题}
+    % ...
+  \end{figure}
 \end{latex}
 
 \shtthesis{} 提供了 nomenclatures 环境用于在研究生论文中生成符号列表，其使用方法为：
 \begin{latex}
-\begin{nomenclatures}[<标题>]
-  \head[<单位表头>]{<符号表头>}{<描述表头>}
-  \item[<单位>]{<符号>}{<描述>}
-  % ...
-\end{nomenclatures}
+  \begin{nomenclatures}[<标题>]
+    \head[<单位表头>]{<符号表头>}{<描述表头>}
+    \item[<单位>]{<符号>}{<描述>}
+    % ...
+  \end{nomenclatures}
 \end{latex}
 每次 nomenclatures 调用会分别生成一组符号列表，每一 \verb|\item| 会生成一行符号描述。若 \verb|<标题>| 不为空则会为当前组生成一个不编号的 section 级的标题。\verb|\head| 为可选指令，会为当前组生成一个“表头”，但必须在 \verb|\item| 之前列出。\verb|\item| 接受一个可选参数 \verb|<单位>| 作为符号的单位，若其不为空则在当前行右对齐出现。nomenclatures 的使用样例可以参考 \jobname.tex 中“符号列表”部分。注意在 \shtthesis{} v\version{} 中各 \verb|\item| 的 \verb|<描述>| 在折行后会出现排版错误，故暂时不支持较长的符号描述。
 
@@ -600,39 +600,39 @@
 \subsection{编号公式}
 在排版研究生论文时，\shtthesis{} 通过 \textsf{mathtools} 宏包在公式编号前添加 $\ldots$ 以符合《规范》对公式编号的格式要求，如：
 \begin{align}
-P(A|B) &= \frac{P(A)P(B|A)}{P(B)} \label{eq::bayesian}
+  P(A|B) & = \frac{P(A)P(B|A)}{P(B)} \label{eq::bayesian}
 \end{align}
 同时重载了 \verb|\eqref|，使得公式编号格式修改后，其引用格式仍与 \textsf{amsmath} 无异：贝叶斯定理~\eqref{eq::bayesian}。排版本科生论文时不修改公式编号格式。
 
 \shtthesis{} 使用 \textsf{unicode-math} 宏包进行公式排版，因此在数学环境内既可以用标准 \LaTeX{} 宏，也可以直接输入 Unicode 符号。例如 $\oiint$ 符号可以通过 \verb|$\oiint$| 录入，也可以直接使用 Unicode 符号 \verb|$|$∯$\verb|$| （对应 \verb|U+0222F| 码点） 录入。以下测试公式来自 \citet{clerkma2013unicode}，其中所有字符均直接使用对应 Unicode 符号录入。
 \begin{align}
-& ⊢ ∀x[(Fx ∨ Gx) → \mathord{∼}Hx] \\
-& ⊨ ¬∃y∀x[x∈y ↔ x∉x]  \\
-& ⊭ x ∩ (y ∪ z) ≠ (x ∩ y) ∪ (x ∩ z) \\
-& ⊢ ⟦α⟧ = ℵ₀ → α ≇ ℘(α) \\
-& ⌜ψ[(℩x)φx]⌝ ≝ ⌜(∃x)[φx ∧ (∀z)(φz ⊃ x=z) ∧ ψx]⌝ \\
-& ⊢ (P ⥽ Q) ⥽ (□P ⥽ ◇Q)
+   & ⊢ ∀x[(Fx ∨ Gx) → \mathord{∼}Hx]                \\
+   & ⊨ ¬∃y∀x[x∈y ↔ x∉x]                             \\
+   & ⊭ x ∩ (y ∪ z) ≠ (x ∩ y) ∪ (x ∩ z)              \\
+   & ⊢ ⟦α⟧ = ℵ₀ → α ≇ ℘(α)                          \\
+   & ⌜ψ[(℩x)φx]⌝ ≝ ⌜(∃x)[φx ∧ (∀z)(φz ⊃ x=z) ∧ ψx]⌝ \\
+   & ⊢ (P ⥽ Q) ⥽ (□P ⥽ ◇Q)
 \end{align}
 
 \subsection{数学环境}
 \shtthesis 通过 \textsf{amsthm} 宏包定义了常用的数学环境和证明环境，如表~\ref{tab::math_envs} 所列。其中，英文表示 tex 文档内调用的环境名称，中文表示排版后论文中显示的环境名称。
 
 \begin{table}[htb]
-\centering
-\caption{\shtthesis 提供的数学环境}
-\label{tab::math_envs}
-\begin{tabular}{*{5}{c}}
-  \toprule
-  theorem & lemma & corollary & proposition & conjecture \\
-  定理    & 引理  & 推论       & 命题        & 猜想       \\
-  \midrule
-  definition & axiom & example & problem & exercise \\
-  定义       & 公理  & 例       & 问题    & 练习     \\
-  \midrule
-  remark & & & & \\
-  注 & & & & \\
-  \bottomrule
-\end{tabular}
+  \centering
+  \caption{\shtthesis 提供的数学环境}
+  \label{tab::math_envs}
+  \begin{tabular}{*{5}{c}}
+    \toprule
+    theorem    & lemma & corollary & proposition & conjecture \\
+    定理         & 引理    & 推论        & 命题          & 猜想         \\
+    \midrule
+    definition & axiom & example   & problem     & exercise   \\
+    定义         & 公理    & 例         & 问题          & 练习         \\
+    \midrule
+    remark     &       &           &             &            \\
+    注          &       &           &             &            \\
+    \bottomrule
+  \end{tabular}
 \end{table}
 
 \begin{theorem}[Unicode-CJK 覆盖定理]
@@ -679,23 +679,23 @@ P(A|B) &= \frac{P(A)P(B|A)}{P(B)} \label{eq::bayesian}
 }
 % ...
 \begin{document}
-  % ...
-  \makebiblio
+% ...
+\makebiblio
 \end{latex}
 
 需要注意若文献条目的作者姓名非英文，则需额外增加 key 字段指定作者英文姓名，并在姓氏拼英后加注音调，以确保文献条目在文末的参考文献中正确排列。例如 \citet{bravo1990comparative} 无需额外处理，而 \citet{chen1980zhongguo} 对应的 bib 条目需修改为
 \begin{latex}
-@incollection{chen1980zhongguo,
-  author    = {陈晋镳 and 张惠民 and 朱士兴 and 赵震 and 王振刚},
-  key       = {Chen2 Jing Ao Zhang1 Hui Ming Zhu1 Shi Xing Zhao4 Zhen Wang2 Zhen Gang},
-  title     = {蓟县震旦亚界研究},
-  editor    = {中国地质科学院天津地质矿产研究所},
-  booktitle = {中国震旦亚界},
-  address   = {天津},
-  publisher = {天津科学技术出版社},
-  year      = {1980},
-  pages     = {56--114},
-}
+  @incollection{chen1980zhongguo,
+    author    = {陈晋镳 and 张惠民 and 朱士兴 and 赵震 and 王振刚},
+    key       = {Chen2 Jing Ao Zhang1 Hui Ming Zhu1 Shi Xing Zhao4 Zhen Wang2 Zhen Gang},
+    title     = {蓟县震旦亚界研究},
+    editor    = {中国地质科学院天津地质矿产研究所},
+    booktitle = {中国震旦亚界},
+    address   = {天津},
+    publisher = {天津科学技术出版社},
+    year      = {1980},
+    pages     = {56--114},
+  }
 \end{latex}
 
 \subsection{列表环境}
@@ -726,7 +726,7 @@ P(A|B) &= \frac{P(A)P(B|A)}{P(B)} \label{eq::bayesian}
   \item[第一章第三条] 劳动者享有平等就业和选择职业的权利、取得劳动报酬的权利、休息休假的权利、获得劳动安全卫生保护的权利、接受职业技能培训的权利、享受社会保险和福利的权利、提请劳动争议处理的权利以及法律规定的其他劳动权利。
   \item[第四章第三十六条] 国家实行劳动者每日工作时间不超过八小时、平均每周工作时间不超过四十四小时的工时制度。
   \item[第四章第四十一条] 用人单位由于生产经营需要，经与工会和劳动者协商后可以延长工作时间，一般每日不得超过一小时；因特殊原因需要延长工作时间的，在保障劳动者身体健康的条件下延长工作时间每日不得超过三小时，但是每月不得超过三十六小时。
-  \item[第四章第四十三条] 用人单位不得违反本法规定延长劳动者的工作时间。   
+  \item[第四章第四十三条] 用人单位不得违反本法规定延长劳动者的工作时间。
 \end{description}
 
 \subsection{双语图表标题}
@@ -749,17 +749,17 @@ P(A|B) &= \frac{P(A)P(B|A)}{P(B)} \label{eq::bayesian}
 
 由于在排版较长的、自包含的图表标题时，使用双语图表标题会导致可读性下降，\shtthesis{} 默认不载入 \textsf{bicaption} 宏包。（ \shtthesis{} 作者在 2020 年学位申请时并未使用双语标题。）若确实需要双语标题，可在导言区内手动载入 \textsf{bicaption}。注意需要设定 \verb|list=off| 以确保英文标题不出现在图表列表中：
 \begin{latex}
-\usepackage[list=off]{bicaption}
-\captionsetup[figure][bi-second]{name=Figure}
-\captionsetup[table][bi-second]{name=Table}
+  \usepackage[list=off]{bicaption}
+  \captionsetup[figure][bi-second]{name=Figure}
+  \captionsetup[table][bi-second]{name=Table}
 \end{latex}
 
 \section{附录及其他内容} \label{sec::backmatter}
 正文完成后，使用 \verb|\makebiblio| 命令可生成参考文献，若需读取自定义 bib 文件请参考第~\ref{sec::citation} 节。使用 \verb|\appendix| 命令后，即可像书写正文一样书写附录。默认目录中只显示“附录”一项，不显示附录各级标题。
 \begin{latex}
-\appendix
-\chapter{...}
-% ...
+  \appendix
+  \chapter{...}
+  % ...
 \end{latex}
 
 《规范》要求在文末依此列出致谢、作者简历、攻读学位期间发表的论文与研究成果。用户可使用 \shtthesis{} 提供的相应环境 acknowledgement、resume、publications、patents 和 projects 进行排版。同时为了生成符合盲审要求的论文，\shtthesis{} 也提供了对应的\emph{匿名环境} publications*、patents* 和 projects*。在打开 \verb|anonymous| 选项（第~\ref{sec::option_anonymous} 节）后，论文中不出现“致谢”一节，作者简历内容替换为匿名字符串，其他小节使用匿名环境内容排版。注意在第一次使用任一上述环境前，需要使用 \verb|\backmatter| 切换至后记模式。
@@ -767,26 +767,26 @@ P(A|B) &= \frac{P(A)P(B|A)}{P(B)} \label{eq::bayesian}
 \subsection{致谢}
 在 acknowledgement 环境内书写致谢，致谢内容在匿名模式下不显示。
 \begin{latex}
-\begin{acknowledgement}
-  致谢信息……
-\end{acknowledgement}
+  \begin{acknowledgement}
+    致谢信息……
+  \end{acknowledgement}
 \end{latex}
 
 \subsection{简历及科研成果}
 此部分需要依此书写个人简历（resume 环境）、已发表（或正式接受）的学术论文（publications 和 publications* 环境）、申请或已获得的专利（patents 和 patents* 环境）、参加的研究项目及获奖情况（projects 和 projects*）。根据是否匿名分别显示非匿名环境内容和匿名环境内容。
 \begin{latex}
-\begin{resume}
-  个人简历…… （仅非匿名环境显示）
-\end{resume}
+  \begin{resume}
+    个人简历…… （仅非匿名环境显示）
+  \end{resume}
 
-\begin{publications}
-  论文发表记录…… （非匿名时显示）
-\end{publications}
+  \begin{publications}
+    论文发表记录…… （非匿名时显示）
+  \end{publications}
 
-\begin{publications*}
-  论文发表记录…… （匿名时显示）
-\end{publications*}
-% ...
+  \begin{publications*}
+    论文发表记录…… （匿名时显示）
+  \end{publications*}
+  % ...
 \end{latex}
 
 \makebiblio
@@ -800,9 +800,9 @@ P(A|B) &= \frac{P(A)P(B|A)}{P(B)} \label{eq::bayesian}
 \providecommand{\Tensor}[1]{\ensuremath{\symbfsf{ #1 }}}
 \begin{equation}
   \begin{cases}
-      \frac{\partial \rho}{\partial t} + \nabla\cdot(\rho\Vector{V}) = 0 \\
-      \frac{\partial (\rho\Vector{V})}{\partial t} + \nabla\cdot(\rho\Vector{V}\Vector{V}) = \nabla\cdot\Tensor{\sigma} \\
-      \frac{\partial (\rho E)}{\partial t} + \nabla\cdot(\rho E\Vector{V}) = \nabla\cdot(k\nabla T) + \nabla\cdot(\Tensor{\sigma}\cdot\Vector{V})
+    \frac{\partial \rho}{\partial t} + \nabla\cdot(\rho\Vector{V}) = 0                                                \\
+    \frac{\partial (\rho\Vector{V})}{\partial t} + \nabla\cdot(\rho\Vector{V}\Vector{V}) = \nabla\cdot\Tensor{\sigma} \\
+    \frac{\partial (\rho E)}{\partial t} + \nabla\cdot(\rho E\Vector{V}) = \nabla\cdot(k\nabla T) + \nabla\cdot(\Tensor{\sigma}\cdot\Vector{V})
   \end{cases}
 \end{equation}
 \begin{equation}
@@ -810,23 +810,23 @@ P(A|B) &= \frac{P(A)P(B|A)}{P(B)} \label{eq::bayesian}
 \end{equation}
 \begin{equation*}
   \begin{split}
-      \symcal{L} \{f\}(s) &= \int _{0^{-}}^{\infty} f(t) e^{-st} \, \symup{d}t, \ 
-      \symscr{L} \{f\}(s) = \int _{0^{-}}^{\infty} f(t) e^{-st} \, \symup{d}t\\
-      \symcal{F} {\bigl (} f(x+x_{0}) {\bigr )} &= \symcal{F} {\bigl (} f(x) {\bigr )} e^{2\pi i\xi x_{0}}, \ 
-      \symscr{F} {\bigl (} f(x+x_{0}) {\bigr )} = \symscr{F} {\bigl (} f(x) {\bigr )} e^{2\pi i\xi x_{0}}
+    \symcal{L} \{f\}(s) &= \int _{0^{-}}^{\infty} f(t) e^{-st} \, \symup{d}t, \
+    \symscr{L} \{f\}(s) = \int _{0^{-}}^{\infty} f(t) e^{-st} \, \symup{d}t\\
+    \symcal{F} {\bigl (} f(x+x_{0}) {\bigr )} &= \symcal{F} {\bigl (} f(x) {\bigr )} e^{2\pi i\xi x_{0}}, \
+    \symscr{F} {\bigl (} f(x+x_{0}) {\bigr )} = \symscr{F} {\bigl (} f(x) {\bigr )} e^{2\pi i\xi x_{0}}
   \end{split}
 \end{equation*}
 
 \begin{center}
-\begin{tabular}{*{4}{l}}
-  \toprule
-  Ordinary math& $A,F,L,2,3,5,\sigma$& \verb|\symup|& $\symup{A,F,L,2,3,5,\sigma}$ \\
-  \verb|\symbf|& $\symbf{A,F,L,2,3,5,\sigma}$& \verb|\symit|& $\symit{A,F,L,2,3,5,\sigma}$ \\
-  \verb|\symsf|& $\symsf{A,F,L,2,3,5,\sigma}$& \verb|\symtt|& $\symtt{A,F,L,2,3,5,\sigma}$ \\
-  \verb|\symfrak|& $\symfrak{A,F,L,2,3,5,\sigma}$& \verb|\symbb|& $\symbb{A,F,L,2,3,5,\sigma}$ \\
-  \verb|\symcal|& $\symcal{A,F,L,2,3,5,\sigma}$& \verb|\symscr|& $\symscr{A,F,L,2,3,5,\sigma}$ \\
-  \bottomrule
-\end{tabular}
+  \begin{tabular}{*{4}{l}}
+    \toprule
+    Ordinary math   & $A,F,L,2,3,5,\sigma$           & \verb|\symup|  & $\symup{A,F,L,2,3,5,\sigma}$  \\
+    \verb|\symbf|   & $\symbf{A,F,L,2,3,5,\sigma}$   & \verb|\symit|  & $\symit{A,F,L,2,3,5,\sigma}$  \\
+    \verb|\symsf|   & $\symsf{A,F,L,2,3,5,\sigma}$   & \verb|\symtt|  & $\symtt{A,F,L,2,3,5,\sigma}$  \\
+    \verb|\symfrak| & $\symfrak{A,F,L,2,3,5,\sigma}$ & \verb|\symbb|  & $\symbb{A,F,L,2,3,5,\sigma}$  \\
+    \verb|\symcal|  & $\symcal{A,F,L,2,3,5,\sigma}$  & \verb|\symscr| & $\symscr{A,F,L,2,3,5,\sigma}$ \\
+    \bottomrule
+  \end{tabular}
 \end{center}
 
 \section{排版生僻字} \label{sec::chs_rare}
@@ -840,33 +840,33 @@ P(A|B) &= \frac{P(A)P(B|A)}{P(B)} \label{eq::bayesian}
 
 \backmatter
 \begin{acknowledgement}
-\shtthesis{} 派生于中国科学院大学论文模板 \textsf{ucasthesis}\footnote{\url{https://github.com/mohuangrui/ucasthesis}，使用 GPLv3 许可证分发。}；v0.2.0 开发过程中参考了清华大学论文模板 \textsf{thuthesis}\footnote{\url{https://www.ctan.org/pkg/thuthesis}，使用 LPPL-1.3c 许可证分发。}，特别是 \verb|\thusetup| 命令的设计和实现；v0.3.0 及后续版本开发过程中参考了复旦大学论文模板 \textsf{fduthesis}\footnote{\url{https://www.ctan.org/pkg/fduthesis}，使用 LPPL-1.3c 许可证分发。}，以及其超链接配色方案。这些项目中流淌的智慧，以及项目作者们的专业态度和共享精神使得 \shtthesis{} 的开发及完善成为可能。
+  \shtthesis{} 派生于中国科学院大学论文模板 \textsf{ucasthesis}\footnote{\url{https://github.com/mohuangrui/ucasthesis}，使用 GPLv3 许可证分发。}；v0.2.0 开发过程中参考了清华大学论文模板 \textsf{thuthesis}\footnote{\url{https://www.ctan.org/pkg/thuthesis}，使用 LPPL-1.3c 许可证分发。}，特别是 \verb|\thusetup| 命令的设计和实现；v0.3.0 及后续版本开发过程中参考了复旦大学论文模板 \textsf{fduthesis}\footnote{\url{https://www.ctan.org/pkg/fduthesis}，使用 LPPL-1.3c 许可证分发。}，以及其超链接配色方案。这些项目中流淌的智慧，以及项目作者们的专业态度和共享精神使得 \shtthesis{} 的开发及完善成为可能。
 \end{acknowledgement}
 
 \ifgraduate
-\begin{resume}
-  李润东，\shtthesis{} 项目初版作者及维护者，热爱摸鱼。
-\end{resume}
+  \begin{resume}
+    李润东，\shtthesis{} 项目初版作者及维护者，热爱摸鱼。
+  \end{resume}
 
-\begin{publications}
-  论文发表…… （非匿名环境）
-\end{publications}
+  \begin{publications}
+    论文发表…… （非匿名环境）
+  \end{publications}
 
-\begin{publications*}
-  论文发表…… （匿名环境）
-\end{publications*}
+  \begin{publications*}
+    论文发表…… （匿名环境）
+  \end{publications*}
 
-\begin{patents}
-  专利申请或授权记录…… （非匿名环境）
-\end{patents}
+  \begin{patents}
+    专利申请或授权记录…… （非匿名环境）
+  \end{patents}
 
-\begin{patents*}
-  专利申请或授权记录…… （匿名环境）
-\end{patents*}
+  \begin{patents*}
+    专利申请或授权记录…… （匿名环境）
+  \end{patents*}
 
-\begin{projects}
-  个人参与的科研项目、获奖情况…… （仅非匿名环境显示）
-\end{projects}
+  \begin{projects}
+    个人参与的科研项目、获奖情况…… （仅非匿名环境显示）
+  \end{projects}
 \fi
 
 \end{document}
